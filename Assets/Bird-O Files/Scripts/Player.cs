@@ -22,8 +22,14 @@ public class Player : MonoBehaviour
         rb.linearVelocity = movementDirection * movementSpeed;
     }
     
-    
+    void OnCollisionEnter2D(Collision2D collision)
+    {
+        Debug.Log("collided with: " + collision.gameObject.name);
+    }
         
-    
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        Debug.Log("trigger with: " + collision.gameObject.name);
+    }
 }
 

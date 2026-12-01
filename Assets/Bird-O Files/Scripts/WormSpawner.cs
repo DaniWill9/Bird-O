@@ -1,21 +1,25 @@
-using System;
+
 using UnityEngine;
 using Random = UnityEngine.Random;
+
 public class WormSpawner : MonoBehaviour
 {
     [Header("Spawner settings")]
-    
-    public Transform Player;
+
     public GameObject[] enemyPrefabs;
 
     public float spawnInterval = 2f;
-    public float spawnRadius = 12f;
     public float timer = 0f;
 
+    [Header("Spawn Area")]
+
+    public float minX = -13f;
+    public float maxX = 13f;
+    public float minY = -7f;
+    public float maxY = 5f;
 
     private void Update()
     {
-        if (Player == null) return;
         timer += Time.deltaTime;
 
         if (timer >= spawnInterval)
@@ -23,13 +27,19 @@ public class WormSpawner : MonoBehaviour
             SpawnEnemy();
             timer = 0f;
         }
-    } 
-     void SpawnEnemy()
-    {
-        GameObject enemy = enemyPrefabs[Random.Range(0, enemyPrefabs.Length)];
-        
-        Vector2 spawnPos =(Vector2)Player.position + Random.insideUnitCircle.normalized * spawnRadius;
-        Instantiate(enemy, spawnPos, Quaternion.identity);
+    }
 
+    void SpawnEnemy()
+    {
+        if (enemyPrefabs.Length == 0) return;
+
+        GameObject enemy = enemyPrefabs[Random.Range(0, enemyPrefabs.Length)];
+
+        float randomX = Random.Range(minX, maxX);
+        float randomY = Random.Range(minY, maxY);
+
+        Vector2 spawnPos = new Vector2(randomX, randomY);
+
+        Instantiate(enemy, spawnPos, Quaternion.identity);
     }
 }

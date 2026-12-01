@@ -1,8 +1,9 @@
 Initialising UDS system complete:
   - System type: Client
-  - Resource namespace: 6b676b4b2de49fd1b16823958048f91d
+  - Resource namespace: d4a7be22362dd9caebd72d7e1a10598a
   - Shared memory size: 1073741824
   - Command buffer id: 1052576
   - Command buffer size: 8192
   - Hashmap size: 4194304
   - Service connected: false
+Shut down UDS service system complete

@@ -1,18 +1,18 @@
 {
   "context": {
-    "projectPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Packages",
+    "projectPath": "D:/Git/Bird-O/Packages",
     "unityVersion": "6000.6.0f1"
   },
   "inputs": [
-    "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Packages/manifest.json",
-    "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Packages/packages-lock.json",
-    "/Applications/Unity/Hub/Editor/6000.6.0f1-x86_64/Unity.app/Contents/Resources/PackageManager/BuiltInPackages/BuiltInPackagesCombined.sha1"
+    "D:\\Git\\Bird-O\\Packages\\manifest.json",
+    "D:\\Git\\Bird-O\\Packages\\packages-lock.json",
+    "C:\\6000.6.0f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\BuiltInPackagesCombined.sha1"
   ],
   "outputs": {
     "com.unity.2d.animation@16.0.0": {
       "name": "com.unity.2d.animation",
       "displayName": "2D Animation",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.2d.animation@147f6a6d9e7f",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.2d.animation@147f6a6d9e7f",
       "fingerprint": "147f6a6d9e7fde41da2a69d5e325f014f80c0449",
       "editorCompatibility": "6000.6.0a7",
       "version": "16.0.0",
@@ -22,7 +22,7 @@
     "com.unity.2d.aseprite@6.0.0": {
       "name": "com.unity.2d.aseprite",
       "displayName": "2D Aseprite Importer",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.2d.aseprite@ab909e3e9b5f",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.2d.aseprite@ab909e3e9b5f",
       "fingerprint": "ab909e3e9b5fc0499b261a0c86d0c633a37f3931",
       "editorCompatibility": "6000.6.0a6",
       "version": "6.0.0",
@@ -32,7 +32,7 @@
     "com.unity.2d.psdimporter@15.0.0": {
       "name": "com.unity.2d.psdimporter",
       "displayName": "2D PSD Importer",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.2d.psdimporter@3ef8178676f6",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.2d.psdimporter@3ef8178676f6",
       "fingerprint": "3ef8178676f64c7ff48e20cbd2fb707a71f0e0cf",
       "editorCompatibility": "6000.6.0a7",
       "version": "15.0.0",
@@ -42,7 +42,7 @@
     "com.unity.2d.sprite@1.0.0": {
       "name": "com.unity.2d.sprite",
       "displayName": "2D Sprite",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.2d.sprite@947350d67f82",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.2d.sprite@947350d67f82",
       "fingerprint": "947350d67f82d1927c325424cc1faf81356669a5",
       "version": "1.0.0",
       "source": "builtin",
@@ -51,7 +51,7 @@
     "com.unity.2d.spriteshape@16.0.0": {
       "name": "com.unity.2d.spriteshape",
       "displayName": "2D SpriteShape",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.2d.spriteshape@42798c9d35d3",
       "fingerprint": "42798c9d35d3d83466a6eac06e49b1c4284e0514",
       "editorCompatibility": "6000.6.0a7",
       "version": "16.0.0",
@@ -61,7 +61,7 @@
     "com.unity.2d.tilemap@1.0.0": {
       "name": "com.unity.2d.tilemap",
       "displayName": "2D Tilemap Editor",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.2d.tilemap@639ca1d99254",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.2d.tilemap@639ca1d99254",
       "fingerprint": "639ca1d992548a980da78b964986b9d2391714b7",
       "version": "1.0.0",
       "source": "builtin",
@@ -70,7 +70,7 @@
     "com.unity.2d.tilemap.extras@9.0.0": {
       "name": "com.unity.2d.tilemap.extras",
       "displayName": "2D Tilemap Extras",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.2d.tilemap.extras@598e8b65eaae",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.2d.tilemap.extras@598e8b65eaae",
       "fingerprint": "598e8b65eaaeab80c4758ee3c74eaa24a7ba5613",
       "editorCompatibility": "6000.6.0a7",
       "version": "9.0.0",
@@ -80,7 +80,7 @@
     "com.unity.2d.tooling@4.0.0": {
       "name": "com.unity.2d.tooling",
       "displayName": "2D Tooling",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.2d.tooling@92c2769ac09c",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.2d.tooling@92c2769ac09c",
       "fingerprint": "92c2769ac09c72ede83d257b6fe0492b180908b8",
       "editorCompatibility": "6000.6.0a1",
       "version": "4.0.0",
@@ -90,7 +90,7 @@
     "com.unity.ai.navigation@2.0.14": {
       "name": "com.unity.ai.navigation",
       "displayName": "AI Navigation",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.ai.navigation@134dd6a3b97b",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.ai.navigation@134dd6a3b97b",
       "fingerprint": "134dd6a3b97bb75be809e267fbcd9c5071579dd2",
       "editorCompatibility": "6000.0.0a1",
       "version": "2.0.14",
@@ -100,7 +100,7 @@
     "com.unity.analytics@3.8.2": {
       "name": "com.unity.analytics",
       "displayName": "Analytics Library",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.analytics@c9d14a6bdec6",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.analytics@c9d14a6bdec6",
       "fingerprint": "c9d14a6bdec6bc414ff1cab77dd82647a9fa1334",
       "editorCompatibility": "2019.3.0a1",
       "version": "3.8.2",
@@ -110,7 +110,7 @@
     "com.unity.collab-proxy@2.13.6": {
       "name": "com.unity.collab-proxy",
       "displayName": "Unity Version Control",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.collab-proxy@4628d2ba6ea4",
       "fingerprint": "4628d2ba6ea45aaa16a8b78239d0f6f9c2176982",
       "editorCompatibility": "6000.0.0a1",
       "version": "2.13.6",
@@ -120,7 +120,7 @@
     "com.unity.ide.rider@3.0.38": {
       "name": "com.unity.ide.rider",
       "displayName": "JetBrains Rider Editor",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.ide.rider@1f60b3138684",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.ide.rider@1f60b3138684",
       "fingerprint": "1f60b3138684c97af67aa8d911b1632ba916d29d",
       "editorCompatibility": "2021.3.0a1",
       "version": "3.0.38",
@@ -130,7 +130,7 @@
     "com.unity.ide.visualstudio@2.0.26": {
       "name": "com.unity.ide.visualstudio",
       "displayName": "Visual Studio Editor",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.ide.visualstudio@a99d56dec63f",
       "fingerprint": "a99d56dec63ffb3a911a5a9bce9b77ba862a601c",
       "editorCompatibility": "2021.3.0a1",
       "version": "2.0.26",
@@ -140,7 +140,7 @@
     "com.unity.inputsystem@1.20.0": {
       "name": "com.unity.inputsystem",
       "displayName": "Input System",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.inputsystem@7a4e1a2a8194",
       "fingerprint": "7a4e1a2a81941121ffc0721a14009b46299dada1",
       "editorCompatibility": "6000.0.0a1",
       "version": "1.20.0",
@@ -150,7 +150,7 @@
     "com.unity.learn.iet-framework@6.0.7": {
       "name": "com.unity.learn.iet-framework",
       "displayName": "Tutorial Framework",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.learn.iet-framework@96330db47073",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.learn.iet-framework@96330db47073",
       "fingerprint": "96330db47073d413830765ad43ebc80b3cc907be",
       "editorCompatibility": "6000.0.0f1",
       "version": "6.0.7",
@@ -160,7 +160,7 @@
     "com.unity.microsoft.gdk@1.7.0": {
       "name": "com.unity.microsoft.gdk",
       "displayName": "Microsoft GDK API",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.microsoft.gdk@3b45a9994164",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.microsoft.gdk@3b45a9994164",
       "fingerprint": "3b45a99941649f6da3110109e1207c1ef153893f",
       "editorCompatibility": "6000.0.0a1",
       "version": "1.7.0",
@@ -170,7 +170,7 @@
     "com.unity.microsoft.gdk.tools@1.7.0": {
       "name": "com.unity.microsoft.gdk.tools",
       "displayName": "Microsoft GDK Tools",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.microsoft.gdk.tools@d61763b7f228",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.microsoft.gdk.tools@d61763b7f228",
       "fingerprint": "d61763b7f2283e1a643cd808656735c0c04b695b",
       "editorCompatibility": "6000.0.0a1",
       "version": "1.7.0",
@@ -180,7 +180,7 @@
     "com.unity.multiplayer.center@2.0.1": {
       "name": "com.unity.multiplayer.center",
       "displayName": "Multiplayer Center",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.multiplayer.center@549886182930",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.multiplayer.center@549886182930",
       "fingerprint": "549886182930d71268e669c8cad270abe436405f",
       "version": "2.0.1",
       "source": "builtin",
@@ -189,7 +189,7 @@
     "com.unity.pipeline@0.7.0-exp.1": {
       "name": "com.unity.pipeline",
       "displayName": "Unity Pipeline",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.pipeline@ab05e9cd7f74",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.pipeline@ab05e9cd7f74",
       "fingerprint": "ab05e9cd7f74cc7e8d9dee579ca5a122192e9335",
       "editorCompatibility": "6000.0.0a1",
       "version": "0.7.0-exp.1",
@@ -199,7 +199,7 @@
     "com.unity.purchasing@5.4.3": {
       "name": "com.unity.purchasing",
       "displayName": "In-App Purchasing",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.purchasing@c771cfd27c96",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.purchasing@c771cfd27c96",
       "fingerprint": "c771cfd27c9657c20b5500d32b7b6a3ef1e3bd0f",
       "editorCompatibility": "2022.3.0a1",
       "version": "5.4.3",
@@ -209,7 +209,7 @@
     "com.unity.render-pipelines.universal@17.6.0": {
       "name": "com.unity.render-pipelines.universal",
       "displayName": "Universal Render Pipeline",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.render-pipelines.universal@8457e85b8184",
       "fingerprint": "8457e85b818408f56ec99d9dbaceac6d05bc3cc1",
       "version": "17.6.0",
       "source": "builtin",
@@ -218,7 +218,7 @@
     "com.unity.test-framework@1.8.0": {
       "name": "com.unity.test-framework",
       "displayName": "Test Framework",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.test-framework@7a3849e09bd0",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.test-framework@7a3849e09bd0",
       "fingerprint": "7a3849e09bd0f747cadfc719c0ea32fa9f539b2f",
       "version": "1.8.0",
       "source": "builtin",
@@ -227,7 +227,7 @@
     "com.unity.timeline@6.6.0": {
       "name": "com.unity.timeline",
       "displayName": "Timeline",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.timeline@281d5f7e7d7d",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.timeline@281d5f7e7d7d",
       "fingerprint": "281d5f7e7d7d844f1fc2ffe4ffa5b8cd5f8f8def",
       "version": "6.6.0",
       "source": "builtin",
@@ -236,7 +236,7 @@
     "com.unity.ugui@2.6.0": {
       "name": "com.unity.ugui",
       "displayName": "uGUI",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.ugui@23caec89ae27",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.ugui@23caec89ae27",
       "fingerprint": "23caec89ae2780ae2aa9b14f95a19c03e3dcdf9e",
       "version": "2.6.0",
       "source": "builtin",
@@ -245,7 +245,7 @@
     "com.unity.visualscripting@1.9.12": {
       "name": "com.unity.visualscripting",
       "displayName": "Visual Scripting",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.visualscripting@4edfcc09512f",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.visualscripting@4edfcc09512f",
       "fingerprint": "4edfcc09512f786fe1a7f50476d320b36dab9676",
       "editorCompatibility": "6000.0.0a1",
       "version": "1.9.12",
@@ -255,7 +255,7 @@
     "com.unity.xr.legacyinputhelpers@3.0.1": {
       "name": "com.unity.xr.legacyinputhelpers",
       "displayName": "XR Legacy Input Helpers",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.xr.legacyinputhelpers@3f62d634f63b",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.xr.legacyinputhelpers@3f62d634f63b",
       "fingerprint": "3f62d634f63be463f9e1f7b0deea814a27526da4",
       "editorCompatibility": "2022.3.0a1",
       "version": "3.0.1",
@@ -265,7 +265,7 @@
     "com.unity.modules.accessibility@1.0.0": {
       "name": "com.unity.modules.accessibility",
       "displayName": "Accessibility",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.accessibility",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.accessibility",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -273,7 +273,7 @@
     "com.unity.modules.adaptiveperformance@1.0.0": {
       "name": "com.unity.modules.adaptiveperformance",
       "displayName": "Adaptive Performance",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.adaptiveperformance",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.adaptiveperformance",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -281,7 +281,7 @@
     "com.unity.modules.ai@1.0.0": {
       "name": "com.unity.modules.ai",
       "displayName": "AI",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.ai",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.ai",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -289,7 +289,7 @@
     "com.unity.modules.androidjni@1.0.0": {
       "name": "com.unity.modules.androidjni",
       "displayName": "Android JNI",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.androidjni",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.androidjni",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -297,7 +297,7 @@
     "com.unity.modules.animation@1.0.0": {
       "name": "com.unity.modules.animation",
       "displayName": "Animation",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.animation",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.animation",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -305,7 +305,7 @@
     "com.unity.modules.assetbundle@1.0.0": {
       "name": "com.unity.modules.assetbundle",
       "displayName": "Asset Bundle",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.assetbundle",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.assetbundle",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -313,7 +313,7 @@
     "com.unity.modules.audio@1.0.0": {
       "name": "com.unity.modules.audio",
       "displayName": "Audio",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.audio",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.audio",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -321,7 +321,7 @@
     "com.unity.modules.cloth@1.0.0": {
       "name": "com.unity.modules.cloth",
       "displayName": "Cloth",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.cloth",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.cloth",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -329,7 +329,7 @@
     "com.unity.modules.director@1.0.0": {
       "name": "com.unity.modules.director",
       "displayName": "Director",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.director",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.director",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -337,7 +337,7 @@
     "com.unity.modules.imageconversion@1.0.0": {
       "name": "com.unity.modules.imageconversion",
       "displayName": "Image Conversion",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.imageconversion",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.imageconversion",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -345,7 +345,7 @@
     "com.unity.modules.imgui@1.0.0": {
       "name": "com.unity.modules.imgui",
       "displayName": "IMGUI",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.imgui",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.imgui",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -353,7 +353,7 @@
     "com.unity.modules.jsonserialize@1.0.0": {
       "name": "com.unity.modules.jsonserialize",
       "displayName": "JSONSerialize",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.jsonserialize",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.jsonserialize",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -361,7 +361,7 @@
     "com.unity.modules.particlesystem@1.0.0": {
       "name": "com.unity.modules.particlesystem",
       "displayName": "Particle System",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.particlesystem",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.particlesystem",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -369,7 +369,7 @@
     "com.unity.modules.physics@1.0.0": {
       "name": "com.unity.modules.physics",
       "displayName": "Physics",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.physics",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.physics",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -377,7 +377,7 @@
     "com.unity.modules.physics2d@1.0.0": {
       "name": "com.unity.modules.physics2d",
       "displayName": "Physics 2D",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.physics2d",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.physics2d",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -385,7 +385,7 @@
     "com.unity.modules.physicscore2d@1.0.0": {
       "name": "com.unity.modules.physicscore2d",
       "displayName": "Physics Core 2D",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.physicscore2d",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.physicscore2d",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -393,7 +393,7 @@
     "com.unity.modules.screencapture@1.0.0": {
       "name": "com.unity.modules.screencapture",
       "displayName": "Screen Capture",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.screencapture",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.screencapture",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -401,7 +401,7 @@
     "com.unity.modules.terrain@1.0.0": {
       "name": "com.unity.modules.terrain",
       "displayName": "Terrain",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.terrain",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.terrain",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -409,7 +409,7 @@
     "com.unity.modules.terrainphysics@1.0.0": {
       "name": "com.unity.modules.terrainphysics",
       "displayName": "Terrain Physics",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.terrainphysics",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.terrainphysics",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -417,7 +417,7 @@
     "com.unity.modules.tetgen@1.0.0": {
       "name": "com.unity.modules.tetgen",
       "displayName": "Tetgen",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.tetgen",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.tetgen",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -425,7 +425,7 @@
     "com.unity.modules.tilemap@1.0.0": {
       "name": "com.unity.modules.tilemap",
       "displayName": "Tilemap",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.tilemap",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.tilemap",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -433,7 +433,7 @@
     "com.unity.modules.timelinefoundation@1.0.0": {
       "name": "com.unity.modules.timelinefoundation",
       "displayName": "Timeline Foundation",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.timelinefoundation",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.timelinefoundation",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -441,7 +441,7 @@
     "com.unity.modules.ui@1.0.0": {
       "name": "com.unity.modules.ui",
       "displayName": "UI",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.ui",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.ui",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -449,7 +449,7 @@
     "com.unity.modules.uielements@1.0.0": {
       "name": "com.unity.modules.uielements",
       "displayName": "UIElements",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.uielements",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.uielements",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -457,7 +457,7 @@
     "com.unity.modules.umbra@1.0.0": {
       "name": "com.unity.modules.umbra",
       "displayName": "Umbra",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.umbra",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.umbra",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -465,7 +465,7 @@
     "com.unity.modules.unityanalytics@1.0.0": {
       "name": "com.unity.modules.unityanalytics",
       "displayName": "Unity Analytics",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.unityanalytics",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.unityanalytics",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -473,7 +473,7 @@
     "com.unity.modules.unitywebrequest@1.0.0": {
       "name": "com.unity.modules.unitywebrequest",
       "displayName": "Unity Web Request",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.unitywebrequest",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.unitywebrequest",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -481,7 +481,7 @@
     "com.unity.modules.unitywebrequestassetbundle@1.0.0": {
       "name": "com.unity.modules.unitywebrequestassetbundle",
       "displayName": "Unity Web Request Asset Bundle",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.unitywebrequestassetbundle",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.unitywebrequestassetbundle",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -489,7 +489,7 @@
     "com.unity.modules.unitywebrequestaudio@1.0.0": {
       "name": "com.unity.modules.unitywebrequestaudio",
       "displayName": "Unity Web Request Audio",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.unitywebrequestaudio",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.unitywebrequestaudio",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -497,7 +497,7 @@
     "com.unity.modules.unitywebrequesttexture@1.0.0": {
       "name": "com.unity.modules.unitywebrequesttexture",
       "displayName": "Unity Web Request Texture",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.unitywebrequesttexture",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.unitywebrequesttexture",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -505,7 +505,7 @@
     "com.unity.modules.unitywebrequestwww@1.0.0": {
       "name": "com.unity.modules.unitywebrequestwww",
       "displayName": "Unity Web Request WWW",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.unitywebrequestwww",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.unitywebrequestwww",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -513,7 +513,7 @@
     "com.unity.modules.vectorgraphics@1.0.0": {
       "name": "com.unity.modules.vectorgraphics",
       "displayName": "Vector Graphics",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.vectorgraphics",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.vectorgraphics",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -521,7 +521,7 @@
     "com.unity.modules.vehicles@1.0.0": {
       "name": "com.unity.modules.vehicles",
       "displayName": "Vehicles",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.vehicles",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.vehicles",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -529,7 +529,7 @@
     "com.unity.modules.video@1.0.0": {
       "name": "com.unity.modules.video",
       "displayName": "Video",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.video",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.video",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -537,7 +537,7 @@
     "com.unity.modules.wind@1.0.0": {
       "name": "com.unity.modules.wind",
       "displayName": "Wind",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.wind",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.wind",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -545,7 +545,7 @@
     "com.unity.modules.xr@1.0.0": {
       "name": "com.unity.modules.xr",
       "displayName": "XR",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.xr",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.xr",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -553,7 +553,7 @@
     "com.unity.modules.subsystems@1.0.0": {
       "name": "com.unity.modules.subsystems",
       "displayName": "Subsystems",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.subsystems",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.subsystems",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -561,7 +561,7 @@
     "com.unity.modules.hierarchycore@1.0.0": {
       "name": "com.unity.modules.hierarchycore",
       "displayName": "Hierarchy Core",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.modules.hierarchycore",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.modules.hierarchycore",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -569,7 +569,7 @@
     "com.unity.ext.nunit@2.1.0": {
       "name": "com.unity.ext.nunit",
       "displayName": "Custom NUnit",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.ext.nunit@0198eae3b53e",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.ext.nunit@0198eae3b53e",
       "fingerprint": "0198eae3b53e4b243332e89e4af7bd396715ad55",
       "version": "2.1.0",
       "source": "builtin",
@@ -578,7 +578,7 @@
     "com.unity.render-pipelines.core@17.6.0": {
       "name": "com.unity.render-pipelines.core",
       "displayName": "Scriptable Render Pipeline Core",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.render-pipelines.core@2d66c71e606e",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.render-pipelines.core@2d66c71e606e",
       "fingerprint": "2d66c71e606e5b2e1ba0611419b383fc0a7b7bec",
       "version": "17.6.0",
       "source": "builtin",
@@ -587,7 +587,7 @@
     "com.unity.shadergraph@17.6.0": {
       "name": "com.unity.shadergraph",
       "displayName": "Shader Graph",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.shadergraph@ef6135652377",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.shadergraph@ef6135652377",
       "fingerprint": "ef6135652377abcaf933ede5b23be972ece60dc9",
       "version": "17.6.0",
       "source": "builtin",
@@ -596,7 +596,7 @@
     "com.unity.render-pipelines.universal-config@17.6.0": {
       "name": "com.unity.render-pipelines.universal-config",
       "displayName": "Universal Render Pipeline Config",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.render-pipelines.universal-config@561422b74439",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.render-pipelines.universal-config@561422b74439",
       "fingerprint": "561422b74439f8598f45a82c4935ca6f1d86f212",
       "version": "17.6.0",
       "source": "builtin",
@@ -605,7 +605,7 @@
     "com.unity.services.core@1.18.0": {
       "name": "com.unity.services.core",
       "displayName": "Services Core",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.services.core@3464cb68d709",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.services.core@3464cb68d709",
       "fingerprint": "3464cb68d7096e9749b8bf60588cfe0568b643fc",
       "editorCompatibility": "2022.3.0a1",
       "version": "1.18.0",
@@ -615,7 +615,7 @@
     "com.unity.nuget.mono-cecil@1.11.6": {
       "name": "com.unity.nuget.mono-cecil",
       "displayName": "Mono Cecil",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.nuget.mono-cecil@ecb9724e46ff",
       "fingerprint": "ecb9724e46fff855c46a4f37f0a3377a3cfffc06",
       "editorCompatibility": "2019.4.0a1",
       "version": "1.11.6",
@@ -625,7 +625,7 @@
     "com.unity.nuget.newtonsoft-json@3.2.2": {
       "name": "com.unity.nuget.newtonsoft-json",
       "displayName": "Newtonsoft Json",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.nuget.newtonsoft-json@4dfd81071c64",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.nuget.newtonsoft-json@4dfd81071c64",
       "fingerprint": "4dfd81071c6475bb9c114f920bfb4e3fc5e28c6a",
       "editorCompatibility": "2018.4.0a1",
       "version": "3.2.2",
@@ -635,7 +635,7 @@
     "com.unity.microsoft.gdk.discovery@1.3.0": {
       "name": "com.unity.microsoft.gdk.discovery",
       "displayName": "Microsoft GDK Discovery",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.microsoft.gdk.discovery@9c2d1c88cf7f",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.microsoft.gdk.discovery@9c2d1c88cf7f",
       "fingerprint": "9c2d1c88cf7fd3fe1e6e30b3f5debefbedd8e99b",
       "editorCompatibility": "2022.3.0a1",
       "version": "1.3.0",
@@ -645,7 +645,7 @@
     "com.unity.editorcoroutines@6.6.0": {
       "name": "com.unity.editorcoroutines",
       "displayName": "Editor Coroutines",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.editorcoroutines@8cd72baa102a",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.editorcoroutines@8cd72baa102a",
       "fingerprint": "8cd72baa102a75e5631acf0fb191d95423f2cb07",
       "version": "6.6.0",
       "source": "builtin",
@@ -654,7 +654,7 @@
     "com.unity.settings-manager@2.1.1": {
       "name": "com.unity.settings-manager",
       "displayName": "Settings Manager",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.settings-manager@0b8638c5ce86",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.settings-manager@0b8638c5ce86",
       "fingerprint": "0b8638c5ce86009d785da17b17aaf629047f64ce",
       "editorCompatibility": "2022.3.0a1",
       "version": "2.1.1",
@@ -664,7 +664,7 @@
     "com.unity.services.analytics@6.3.0": {
       "name": "com.unity.services.analytics",
       "displayName": "Analytics",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.services.analytics@cde4e6cf92f9",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.services.analytics@cde4e6cf92f9",
       "fingerprint": "cde4e6cf92f9fcb43ce29d380df0e9c0b9428e6c",
       "editorCompatibility": "2022.3.0a1",
       "version": "6.3.0",
@@ -674,7 +674,7 @@
     "com.unity.2d.common@15.0.0": {
       "name": "com.unity.2d.common",
       "displayName": "2D Common",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.2d.common@b779c433ed47",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.2d.common@b779c433ed47",
       "fingerprint": "b779c433ed47e1d0311603b4e9f30cdcb66e5628",
       "editorCompatibility": "6000.6.0a1",
       "version": "15.0.0",
@@ -684,7 +684,7 @@
     "com.unity.mathematics@1.4.0": {
       "name": "com.unity.mathematics",
       "displayName": "Mathematics",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.mathematics@8306a64d0cd6",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.mathematics@8306a64d0cd6",
       "fingerprint": "8306a64d0cd683e2e50ce0d909c1f82e70f75669",
       "version": "1.4.0",
       "source": "builtin",
@@ -693,7 +693,7 @@
     "com.unity.collections@6.6.0": {
       "name": "com.unity.collections",
       "displayName": "Collections",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.collections@10fff0607388",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.collections@10fff0607388",
       "fingerprint": "10fff0607388aeb98b314cf1183d493c1e67b9ef",
       "version": "6.6.0",
       "source": "builtin",
@@ -702,7 +702,7 @@
     "com.unity.searcher@4.9.5": {
       "name": "com.unity.searcher",
       "displayName": "Searcher",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.searcher@a463122f2c00",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.searcher@a463122f2c00",
       "fingerprint": "a463122f2c00f83398f41790942a0793431e70ea",
       "editorCompatibility": "6000.0.0a1",
       "version": "4.9.5",
@@ -712,7 +712,7 @@
     "com.unity.graph-authoring@1.0.0": {
       "name": "com.unity.graph-authoring",
       "displayName": "Graph Authoring",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.graph-authoring@cfd2588851ee",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.graph-authoring@cfd2588851ee",
       "fingerprint": "cfd2588851ee248c7989396b0917e843c54c1c6d",
       "version": "1.0.0",
       "source": "builtin",
@@ -721,7 +721,7 @@
     "com.unity.burst@2.0.0": {
       "name": "com.unity.burst",
       "displayName": "Burst",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.burst@626e66ab421b",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.burst@626e66ab421b",
       "fingerprint": "626e66ab421bf31cfa602bb20675290e2a514b01",
       "version": "2.0.0",
       "source": "builtin",
@@ -730,7 +730,7 @@
     "com.unity.profiling.core@1.0.3": {
       "name": "com.unity.profiling.core",
       "displayName": "Unity Profiling Core API",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.profiling.core@8a49f7027d06",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.profiling.core@8a49f7027d06",
       "fingerprint": "8a49f7027d0618e2cb86aa9e4ed5fb4392e8121a",
       "editorCompatibility": "2020.1.0a1",
       "version": "1.0.3",
@@ -740,7 +740,7 @@
     "com.unity.test-framework.performance@6.6.0": {
       "name": "com.unity.test-framework.performance",
       "displayName": "Performance testing API",
-      "resolvedPath": "/Users/chelle/Documents/GitHub/Fall 2026 Prototypes/Bird-O/Library/PackageCache/com.unity.test-framework.performance@0a60b857a52e",
+      "resolvedPath": "D:\\Git\\Bird-O\\Library\\PackageCache\\com.unity.test-framework.performance@0a60b857a52e",
       "fingerprint": "0a60b857a52e56e6a553af8b152e7ba111ab8234",
       "version": "6.6.0",
       "source": "builtin",

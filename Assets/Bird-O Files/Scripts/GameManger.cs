@@ -10,6 +10,8 @@ public class GameMangerScript : MonoBehaviour
     public GameObject winScreen;
     public TMP_Text wormText;
     public TMP_Text timerText;
+    public GameObject timer;
+    public GameObject wormCounter;
     public int wormsEaten = 0;
     public int wormsNeededForBoss = 5;
     public float timeLeft = 60f;
@@ -27,6 +29,8 @@ public class GameMangerScript : MonoBehaviour
         //hide end game screen
         endScreen.SetActive(false);
         winScreen.SetActive(false);
+        wormCounter.SetActive(false);
+        timer.SetActive(false);
         gameStarted = false;
         gameEnded = false;
         //pause the game
@@ -56,6 +60,8 @@ public class GameMangerScript : MonoBehaviour
         startScreen.SetActive(false);
         gameStarted = true;
         gameEnded = false;
+        wormCounter.SetActive(true);
+        timer.SetActive(true);
         Time.timeScale = 1f;
 
     }
