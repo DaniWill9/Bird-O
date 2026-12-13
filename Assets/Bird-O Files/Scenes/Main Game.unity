@@ -2365,7 +2365,6 @@ GameObject:
   - component: {fileID: 1668641113}
   - component: {fileID: 1668641118}
   - component: {fileID: 1668641110}
-  - component: {fileID: 1668641117}
   - component: {fileID: 1668641120}
   - component: {fileID: 1668641121}
   m_Layer: 0
@@ -2539,23 +2538,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 7.407914, y: 6.7912955}
   m_EdgeRadius: 0
---- !u!114 &1668641117
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1668641109}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 191d414c0afbe4b0f9aa52b39423401d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BirdStats
-  maxHP: 100
-  currentHP: 100
-  attack: 10
-  hpSlider: {fileID: 445369031}
-  gameManger: {fileID: 364746697}
 --- !u!95 &1668641118
 Animator:
   serializedVersion: 7
@@ -3648,11 +3630,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4fdcd90b2aa544bfb9f428f2e26ee5e6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WormEnemy
-  maxHP: 10
-  currentHP: 0
-  attack: 5
   hungerAmount: 10
-  attackCooldown: 0.5
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

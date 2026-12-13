@@ -9,8 +9,8 @@ public class HungerBar : MonoBehaviour
     public float maxHunger = 100f;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    public float decayRate = 1f;
-    public float movingDecayRate = 2f;
+    public float decayRate = 20f;
+    public float movingDecayRate = 20f;
 
 
     void Start()
@@ -44,8 +44,17 @@ public class HungerBar : MonoBehaviour
         {
             Hunger -= 3f * Time.deltaTime;
         }
+
         Hunger = Mathf.Clamp(Hunger, 0, maxHunger);
         HungerSlider.value = Hunger;
+
+        if (Hunger <= 0)
+        {
+            if (GameMangerScript.instance != null)
+            {
+                GameMangerScript.instance.gameOver();
+            }
+        }
     }
 
     public void AddHunger(float amount)
